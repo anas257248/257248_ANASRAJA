@@ -1,0 +1,346 @@
+function: 1. block of code
+          2. Reusability 
+
+def abc ():
+     Print ("hello world")
+ abc()
+
+
+def abc (name):
+       print (f"My name is {name})
+data= abc("rohit")
+print (data)
+
+
+def Square (num):
+return num*num
+result = square(5)
+print("Square is",result)
+
+
+
+modules: 
+function with import method very useful 
+  import person 
+print(person.great("Rachit"))
+
+
+class blueprint
+object jo bhi store hoga
+
+
+
+
+
+constructor: 
+
+
+
+
+
+ENCAPSULATION: means wrapping data (variables) and methods(function) into a single unit(class).
+
+it also restricts direct access to some of the objects components , protecting the data from accidental modification
+
+
+
+
+
+
+
+INHERITANCE:child class gets properties of parent class
+
+
+
+
+POLYMORPHISM: same function name, different behavior
+
+
+ABSTRACTIONS: hiding details showing only necessary things
+
+
+
+
+pandas : python library
+
+
+importing pandas;
+
+
+
+
+DBMS- DataBase Management system
+
+
+
+
+
+definition: a software program that allows users to create, store, manage, and retrieve data from a database efficiently.
+
+
+
+-query data
+
+
+
+1.json format 
+2.table format 
+
+CREATE DATABASE SCHOOL;
+USE SCHOOL;
+
+
+
+
+CREATE TABLE STUDENTS(
+StudentID varchar (100),
+Age int, City varchar(100));
+
+Insert into Students Values(("Rachit,19,"Gurugram"),("Ritik",12,"Delhi"));
+
+
+Create Table Students( Student_id int)
+
+
+
+CREATE TABLE STUDENT (
+    RollNo VARCHAR(20),
+    Name VARCHAR(50),
+    City VARCHAR(50)
+);
+
+IN
+
+SERT INTO STUDENT (RollNo, Name, City) VALUES
+    ('257248', 'Anas', 'Bulandshahr'),
+    ('257222', 'Arun', 'Gurugram'),
+    ('25DS043', 'Daksh', 'Bulandshahr');
+
+SELECT * FROM STUDENT;
+
+
+
+SELECT name FROM STUDENT;
+
+
+desc STUDENT
+
+Output:
+
++---------+-------+-------------+
+| RollNo  | Name  | City        |
++---------+-------+-------------+
+| 257248  | Anas  | Bulandshahr |
+| 257222  | Arun  | Gurugram    |
+| 25DS043 | Daksh | Bulandshahr |
++---------+-------+-------------+
++-------+
+| name  |
++-------+
+| Anas  |
+| Arun  |
+| Daksh |
++-------+
++--------+-------------+------+-----+---------+-------+
+| Field  | Type        | Null | Key | Default | Extra |
++--------+-------------+------+-----+---------+-------+
+| RollNo | varchar(20) | YES  |     | NULL    |       |
+| Name   | varchar(50) | YES  |     | NULL    |       |
+| City   | varchar(50) | YES  |     | NULL    |       |
++--------+-------------+------+-----+---------+-------+
+
+
+
+
+CREATE TABLE ACTOR (
+    Name VARCHAR(50),
+    Age VARCHAR(50),
+    Film VARCHAR(100)
+);
+
+INSERT INTO ACTOR (Name, Age, Film) VALUES
+    ('Salman_Khan', '59', 'Sultan'),
+    ('Shahrukh_Khan', '60', 'DDLJ'),
+    ('Amir_Khan', '60', 'Dangal');
+
+SELECT * FROM ACTOR;
+
+
+Output:
+
++---------------+------+--------+
+| Name          | Age  | Film   |
++---------------+------+--------+
+| Salman_Khan   | 59   | Sultan |
+| Shahrukh_Khan | 60   | DDLJ   |
+| Amir_Khan     | 60   | Dangal |
++---------------+------+--------+
+
+
+
+
+
+
+
+
+
+
+
+
+DDL(data definition language) to change the structure of Data
+
+
+create
+ALTER- to change in the existing table
+DROP- Remove the database
+Truncate- Remove the Table
+
+
+
+
+ 
+DML(data manipulation language)to change the data
+
+
+1.Select
+2.Update
+3.Insert
+4.Delete
+
+CREATE TABLE EMPLOYEE( 
+  empId INTEGER PRIMARY KEY,
+  name TEXT NOT NULL,
+  dept TEXT NOT NULL
+);
+
+INSERT INTO EMPLOYEE VALUES (0001, 'Clark', 'Sales');
+INSERT INTO EMPLOYEE VALUES (0002, 'Dave', 'Accounting');
+INSERT INTO EMPLOYEE VALUES (0003, 'Ava', 'Sales');
+INSERT INTO EMPLOYEE VALUES (0004, 'Rachit', 'Student'); 
+INSERT INTO EMPLOYEE VALUES (0005, 'Abhay', 'Accounting');
+INSERT INTO EMPLOYEE VALUES (0006, 'Vishal', 'Teacher');
+INSERT INTO EMPLOYEE VALUES (0007, 'Rohini', 'Teacher');
+
+
+SELECT * FROM EMPLOYEE where empid > 0001;
+
+SELECT * FROM EMPLOYEE where dept = 'Sales';
+
+Update EMPLOYEE set name='Rachit' where empId = 2;
+
+SELECT * FROM EMPLOYEE;
+
+delete from EMPLOYEE where empId = 2;
+SELECT * FROM EMPLOYEE;
+
+
+SELECT * from EMPLOYEE where empId >=0002 and empId <=0005;
+SELECT * FROM EMPLOYEE WHERE empId <> 4;
+
+SELECT * from EMPLOYEE where name like '_0%';
+
+SELECT * from EMPLOYEE order by name desc;
+
+SELECT * from EMPLOYEE limit 4;
+
+
+
+select count(*), avg(empId), max(empId),min(empId) from EMPLOYEE;
+
+
+
+
+Output:
+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     2 | Dave   | Accounting |
+|     3 | Ava    | Sales      |
+|     4 | Rachit | Student    |
+|     5 | Abhay  | Accounting |
+|     6 | Vishal | Teacher    |
+|     7 | Rohini | Teacher    |
++-------+--------+------------+
++-------+-------+-------+
+| empId | name  | dept  |
++-------+-------+-------+
+|     1 | Clark | Sales |
+|     3 | Ava   | Sales |
++-------+-------+-------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     1 | Clark  | Sales      |
+|     2 | Rachit | Accounting |
+|     3 | Ava    | Sales      |
+|     4 | Rachit | Student    |
+|     5 | Abhay  | Accounting |
+|     6 | Vishal | Teacher    |
+|     7 | Rohini | Teacher    |
++-------+--------+------------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     1 | Clark  | Sales      |
+|     3 | Ava    | Sales      |
+|     4 | Rachit | Student    |
+|     5 | Abhay  | Accounting |
+|     6 | Vishal | Teacher    |
+|     7 | Rohini | Teacher    |
++-------+--------+------------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     3 | Ava    | Sales      |
+|     4 | Rachit | Student    |
+|     5 | Abhay  | Accounting |
++-------+--------+------------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     1 | Clark  | Sales      |
+|     3 | Ava    | Sales      |
+|     5 | Abhay  | Accounting |
+|     6 | Vishal | Teacher    |
+|     7 | Rohini | Teacher    |
++-------+--------+------------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     6 | Vishal | Teacher    |
+|     7 | Rohini | Teacher    |
+|     4 | Rachit | Student    |
+|     1 | Clark  | Sales      |
+|     3 | Ava    | Sales      |
+|     5 | Abhay  | Accounting |
++-------+--------+------------+
++-------+--------+------------+
+| empId | name   | dept       |
++-------+--------+------------+
+|     1 | Clark  | Sales      |
+|     3 | Ava    | Sales      |
+|     4 | Rachit | Student    |
+|     5 | Abhay  | Accounting |
++-------+--------+------------+
++----------+------------+------------+------------+
+| count(*) | avg(empId) | max(empId) | min(empId) |
++----------+------------+------------+------------+
+|        6 |     4.3333 |          7 |          1 |
++----------+------------+------------+------------+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
